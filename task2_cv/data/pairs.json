@@ -1,0 +1,128 @@
+[
+  {
+    "img0": "images/winter_20160212.png",
+    "img1": "images/spring_20160502.png",
+    "season0": "winter",
+    "season1": "spring",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/winter_20160212.png",
+    "img1": "images/spring_20190313.png",
+    "season0": "winter",
+    "season1": "spring",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/winter_20160212.png",
+    "img1": "images/summer_20160621.png",
+    "season0": "winter",
+    "season1": "summer",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/winter_20160212.png",
+    "img1": "images/summer_20160830.png",
+    "season0": "winter",
+    "season1": "summer",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/winter_20160212.png",
+    "img1": "images/autumn_20190904.png",
+    "season0": "winter",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/winter_20160212.png",
+    "img1": "images/autumn_20190909.png",
+    "season0": "winter",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20160502.png",
+    "img1": "images/summer_20160621.png",
+    "season0": "spring",
+    "season1": "summer",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20160502.png",
+    "img1": "images/summer_20160830.png",
+    "season0": "spring",
+    "season1": "summer",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20160502.png",
+    "img1": "images/autumn_20190904.png",
+    "season0": "spring",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20160502.png",
+    "img1": "images/autumn_20190909.png",
+    "season0": "spring",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20190313.png",
+    "img1": "images/summer_20160621.png",
+    "season0": "spring",
+    "season1": "summer",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20190313.png",
+    "img1": "images/summer_20160830.png",
+    "season0": "spring",
+    "season1": "summer",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20190313.png",
+    "img1": "images/autumn_20190904.png",
+    "season0": "spring",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/spring_20190313.png",
+    "img1": "images/autumn_20190909.png",
+    "season0": "spring",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/summer_20160621.png",
+    "img1": "images/autumn_20190904.png",
+    "season0": "summer",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/summer_20160621.png",
+    "img1": "images/autumn_20190909.png",
+    "season0": "summer",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/summer_20160830.png",
+    "img1": "images/autumn_20190904.png",
+    "season0": "summer",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  },
+  {
+    "img0": "images/summer_20160830.png",
+    "img1": "images/autumn_20190909.png",
+    "season0": "summer",
+    "season1": "autumn",
+    "pair_type": "cross_season"
+  }
+]

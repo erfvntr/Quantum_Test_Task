@@ -1,0 +1,8 @@
+numpy
+Pillow
+rasterio
+opencv-python
+gdown
+matplotlib
+kornia==0.8.3
+torch==2.13.0

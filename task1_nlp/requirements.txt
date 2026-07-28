@@ -1,0 +1,9 @@
+transformers==4.46.0
+datasets
+evaluate
+seqeval
+accelerate
+torch
+numpy
+requests
+beautifulsoup4
